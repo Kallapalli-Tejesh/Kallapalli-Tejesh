@@ -1,25 +1,44 @@
-<h1 align="center">Hi, I'm Your Name 👋</h1>
-<p align="center">Backend developer who loves building small, useful tools.</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://linkedin.com/in/yourname"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white"></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"></a>
-</p>
+<a href="https://portfolio-orcin-two-56.vercel.app"><picture><source media="(prefers-color-scheme: dark) and (min-width: 641px) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="assets/hero-night-d.avif"><source media="(prefers-color-scheme: dark) and (max-width: 640px) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="assets/hero-night-m.avif"><source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="assets/hero-night-d.webp"><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/hero-night-m.webp"><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/hero-day-m.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-day-d.webp"><source media="(max-width: 640px)" type="image/avif" srcset="assets/hero-day-m.avif"><source type="image/avif" srcset="assets/hero-day-d.avif"><img align="top" width="100%" src="assets/hero-day-d.webp" alt="Tejesh Kallapalli. I build what businesses run on. A cloud of lidar points spells the name, then drones rebuild it as a city where every tower is a day of real GitHub activity."></picture></a>
 
-### 🔭 Currently
-- Building a side project called **Something Cool**
-- Learning Rust
+<a href="https://portfolio-orcin-two-56.vercel.app/work"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/tapes-m.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/tapes-d.webp"><source media="(max-width: 640px)" type="image/avif" srcset="assets/tapes-m.avif"><source type="image/avif" srcset="assets/tapes-d.avif"><source media="(max-width: 640px)" srcset="assets/tapes-m.webp"><img align="top" width="100%" src="assets/tapes-d.webp" alt="Websites, drone swarms, Android apps, computer vision, CRMs and customer portals. Next.js, React Native, ROS 2, PX4, PyTorch, Supabase, FastAPI, three.js, PostgreSQL, Expo."></picture></a>
 
-### 🛠 Tech I use
-<p>
-  <img src="https://skillicons.dev/icons?i=py,js,ts,react,node,docker,git" />
-</p>
+<a href="https://portfolio-orcin-two-56.vercel.app/work/akr-infra"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/akr-infra-m.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/akr-infra-d.webp"><source media="(max-width: 640px)" type="image/avif" srcset="assets/akr-infra-m.avif"><source type="image/avif" srcset="assets/akr-infra-d.avif"><source media="(max-width: 640px)" srcset="assets/akr-infra-m.webp"><img align="top" width="100%" src="assets/akr-infra-d.webp" alt="AKR Infra, client work: a real-estate company's website, customer portal, staff web app and Android app. 3 products on one database, 6 Android releases, English and Telugu. Read the case study."></picture></a>
 
-### 📌 Highlights
-| Project | What it does |
-|---|---|
-| [project-one](https://github.com/you/project-one) | One-line description |
-| [project-two](https://github.com/you/project-two) | One-line description |
+<a href="https://portfolio-orcin-two-56.vercel.app/work/atlas"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/atlas-m.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/atlas-d.webp"><source media="(max-width: 640px)" type="image/avif" srcset="assets/atlas-m.avif"><source type="image/avif" srcset="assets/atlas-d.avif"><source media="(max-width: 640px)" srcset="assets/atlas-m.webp"><img align="top" width="100%" src="assets/atlas-d.webp" alt="Atlas, personal project: a multi-drone autonomy stack in simulation. 8 drones on a square-kilometre district, 27 times faster task allocation, 60 fps map view. Downtown Los Santos draws itself as a blueprint, then a scan line turns it into the lidar map. Read the case study."></picture></a>
 
-### 📊 Stats
-<img src="https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=tokyonight" />
+<a href="https://portfolio-orcin-two-56.vercel.app/work/ibvap"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/ibvap-m.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/ibvap-d.webp"><source media="(max-width: 640px)" type="image/avif" srcset="assets/ibvap-m.avif"><source type="image/avif" srcset="assets/ibvap-d.avif"><source media="(max-width: 640px)" srcset="assets/ibvap-m.webp"><img align="top" width="100%" src="assets/ibvap-d.webp" alt="IBVAP, capstone by a team of three: ordinary CCTV cameras turned into an alerting system. 79.9% alert F1 on MOT15, 167 automated tests. Read the case study."></picture></a>
+
+<a href="https://portfolio-orcin-two-56.vercel.app/work/janatha-garage"><picture><source media="(max-width: 640px)" srcset="assets/janatha-garage-m.webp"><img align="top" width="50%" src="assets/janatha-garage-d.webp" alt="Janatha Garage: booking app and admin panel for a garage in Tirupati"></picture></a><a href="https://portfolio-orcin-two-56.vercel.app/work/teluginti"><picture><source media="(max-width: 640px)" srcset="assets/teluginti-m.webp"><img align="top" width="50%" src="assets/teluginti-d.webp" alt="Teluginti: bridal flower shop, moved from Wix to a fast static site"></picture></a><br><a href="https://portfolio-orcin-two-56.vercel.app/work/video-qa"><picture><source media="(max-width: 640px)" srcset="assets/video-qa-m.webp"><img align="top" width="50%" src="assets/video-qa-d.webp" alt="Video QA: questions about video, answered on a 4 GB laptop GPU"></picture></a><a href="https://portfolio-orcin-two-56.vercel.app/work/caelestia"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/caelestia-m.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/caelestia-d.webp"><source media="(max-width: 640px)" type="image/avif" srcset="assets/caelestia-m.avif"><source type="image/avif" srcset="assets/caelestia-d.avif"><source media="(max-width: 640px)" srcset="assets/caelestia-m.webp"><img align="top" width="50%" src="assets/caelestia-d.webp" alt="Caelestia: my Linux desktop, a customised QML shell for Hyprland"></picture></a><br><a href="https://portfolio-orcin-two-56.vercel.app/work/floatchat"><picture><source media="(max-width: 640px)" srcset="assets/floatchat-m.webp"><img align="top" width="50%" src="assets/floatchat-d.webp" alt="FloatChat: plain-English questions over ocean data, a local LLM writes the SQL"></picture></a><a href="https://portfolio-orcin-two-56.vercel.app/work/cortex"><picture><source media="(max-width: 640px)" srcset="assets/cortex-m.webp"><img align="top" width="50%" src="assets/cortex-d.webp" alt="Cortex: local AI assistant that picks chat, your documents or the web"></picture></a><br><a href="https://portfolio-orcin-two-56.vercel.app/work/accessai"><picture><source media="(max-width: 640px)" srcset="assets/accessai-m.webp"><img align="top" width="50%" src="assets/accessai-d.webp" alt="AccessAI: design, paper and demo of a voice-first assistant for blind users"></picture></a><a href="https://portfolio-orcin-two-56.vercel.app/work/arise"><picture><source media="(max-width: 640px)" srcset="assets/arise-m.webp"><img align="top" width="50%" src="assets/arise-d.webp" alt="Arise: training tracker that syncs phone and laptop over home Wi-Fi"></picture></a>
+
+<picture><source media="(max-width: 640px)" srcset="assets/numbers-m.webp"><img align="top" width="100%" src="assets/numbers-d.webp" alt="In numbers: 89 screens and pages built for one client, 101 days from first commit to the sixth Android release, more than 700 automated checks, 210 drones in one simulated light show."></picture>
+
+<a href="mailto:tejeshkallapalli@gmail.com"><picture><source media="(max-width: 640px)" srcset="assets/footer-m.webp"><img align="top" width="100%" src="assets/footer-d.webp" alt="Have something that needs building? Email tejeshkallapalli@gmail.com"></picture></a>
+
+<a href="https://portfolio-orcin-two-56.vercel.app"><picture><source media="(max-width: 640px)" srcset="assets/link-portfolio-m.webp"><img align="top" width="24%" src="assets/link-portfolio-d.webp" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/tejesh-kallapalli"><picture><source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="assets/link-linkedin-dark-d.webp"><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/link-linkedin-dark-m.webp"><source media="(max-width: 640px)" srcset="assets/link-linkedin-light-m.webp"><img align="top" width="24%" src="assets/link-linkedin-light-d.webp" alt="LinkedIn"></picture></a><a href="https://portfolio-orcin-two-56.vercel.app/cv/Tejesh-Kallapalli-CV.pdf"><picture><source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="assets/link-cv-dark-d.webp"><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/link-cv-dark-m.webp"><source media="(max-width: 640px)" srcset="assets/link-cv-light-m.webp"><img align="top" width="24%" src="assets/link-cv-light-d.webp" alt="CV (PDF)"></picture></a><a href="mailto:tejeshkallapalli@gmail.com"><picture><source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="assets/link-email-dark-d.webp"><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/link-email-dark-m.webp"><source media="(max-width: 640px)" srcset="assets/link-email-light-m.webp"><img align="top" width="24%" src="assets/link-email-light-d.webp" alt="Email"></picture></a>
+
+</div>
+
+<details>
+<summary>The same page as plain text</summary>
+
+**Tejesh Kallapalli**, full-stack developer, AI and robotics. I build complete products for clients, and autonomy and computer vision systems of my own.
+
+| Project | What it is | Built with |
+|---|---|---|
+| [AKR Infra](https://portfolio-orcin-two-56.vercel.app/work/akr-infra) | Website, customer portal, staff web app and Android app for a real-estate company ([website preview](https://akr-infia.vercel.app)) | Next.js, Supabase, Expo, React Native, PostgreSQL |
+| [Atlas](https://portfolio-orcin-two-56.vercel.app/work/atlas) | Multi-drone mapping and search, in simulation | ROS 2, PX4, Gazebo, Python, three.js |
+| [IBVAP](https://portfolio-orcin-two-56.vercel.app/work/ibvap) | CCTV cameras turned into an alerting system. Capstone, team of three, I led perception | PyTorch, RF-DETR, ByteTrack, FastAPI, React |
+| [Janatha Garage](https://portfolio-orcin-two-56.vercel.app/work/janatha-garage) | Booking app and admin panel for a garage | Expo, React, Supabase, PostgreSQL |
+| [Teluginti](https://portfolio-orcin-two-56.vercel.app/work/teluginti) | Bridal flower shop rebuilt as a static site ([live](https://teluginti-site.vercel.app)) | React, TypeScript, Vite, Tailwind CSS |
+| [Video QA](https://portfolio-orcin-two-56.vercel.app/work/video-qa) | Vision-language models answering questions about video on a 4 GB GPU. Team of three | PyTorch, Qwen3-VL, Gradio |
+| [FloatChat](https://portfolio-orcin-two-56.vercel.app/work/floatchat) | Plain-English questions over Argo ocean data | FastAPI, Next.js, Ollama, ChromaDB |
+| [Cortex](https://portfolio-orcin-two-56.vercel.app/work/cortex) | Local AI assistant ([source](https://github.com/Kallapalli-Tejesh/Cortex-Personal-AI-Assistant)) | Django, Ollama, Qwen3, ChromaDB |
+| [AccessAI](https://portfolio-orcin-two-56.vercel.app/work/accessai) | Design, paper and browser demo of a voice-first assistant. Co-author | MediaPipe, Tesseract.js, Python |
+| [Arise](https://portfolio-orcin-two-56.vercel.app/work/arise) | Personal training tracker | JavaScript, Android WebView, Python |
+| [Caelestia](https://portfolio-orcin-two-56.vercel.app/work/caelestia) | My fork of the [Caelestia](https://github.com/caelestia-dots/shell) Linux shell | QML, Quickshell, Hyprland |
+
+The city in the opening is drawn from my public contribution graph, 6 September to 25 December 2026: one block per day, taller for more contributions.
+
+</details>
